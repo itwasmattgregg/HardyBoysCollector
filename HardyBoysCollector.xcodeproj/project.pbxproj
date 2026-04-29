@@ -6,13 +6,31 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		8E9EF96A2FA285BE00A5F945 /* hardy_boys_mystery_stories.json in Resources */ = {isa = PBXBuildFile; fileRef = 8E9EF9692FA285BE00A5F945 /* hardy_boys_mystery_stories.json */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		8E9EF93F2FA2810300A5F945 /* HardyBoysCollector.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = HardyBoysCollector.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		8E9EF9692FA285BE00A5F945 /* hardy_boys_mystery_stories.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = hardy_boys_mystery_stories.json; sourceTree = "<group>"; };
 /* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		8E9EF9B42FA29C4100A5F945 /* Exceptions for "HardyBoysCollector" folder in "HardyBoysCollector" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 8E9EF93E2FA2810300A5F945 /* HardyBoysCollector */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		8E9EF9412FA2810300A5F945 /* HardyBoysCollector */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				8E9EF9B42FA29C4100A5F945 /* Exceptions for "HardyBoysCollector" folder in "HardyBoysCollector" target */,
+			);
 			path = HardyBoysCollector;
 			sourceTree = "<group>";
 		};
@@ -32,6 +50,7 @@
 		8E9EF9362FA2810300A5F945 = {
 			isa = PBXGroup;
 			children = (
+				8E9EF9692FA285BE00A5F945 /* hardy_boys_mystery_stories.json */,
 				8E9EF9412FA2810300A5F945 /* HardyBoysCollector */,
 				8E9EF9402FA2810300A5F945 /* Products */,
 			);
@@ -109,6 +128,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				8E9EF96A2FA285BE00A5F945 /* hardy_boys_mystery_stories.json in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -251,11 +271,17 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = YES;
+				CODE_SIGN_ENTITLEMENTS = HardyBoysCollector/HardyBoysCollectorDebug.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
+				CURRENT_PROJECT_VERSION = 2;
 				DEVELOPMENT_TEAM = A6GDPWEW4E;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = HardyBoysCollector/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "HB Collector";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.books";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -266,8 +292,9 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = ItWasMattGregg.HardyBoysCollector;
+				PRODUCT_BUNDLE_IDENTIFIER = com.itwasmattgregg.hardyboyscollector.ios;
 				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
@@ -283,11 +310,17 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = YES;
+				CODE_SIGN_ENTITLEMENTS = HardyBoysCollector/HardyBoysCollector.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
+				CURRENT_PROJECT_VERSION = 2;
 				DEVELOPMENT_TEAM = A6GDPWEW4E;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = HardyBoysCollector/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "HB Collector";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.books";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -298,8 +331,9 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = ItWasMattGregg.HardyBoysCollector;
+				PRODUCT_BUNDLE_IDENTIFIER = com.itwasmattgregg.hardyboyscollector.ios;
 				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
